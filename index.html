@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The ABC of Agentic AI · Visual Bible</title>
+<style>
+  :root { --paper: #07070D; --ink: #DCDCE8; --heading: #FFFFFF; --rule: #1C1C2E; --muted: #58586E; --accent: #E319CF; --card: #0E0E18; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font: 16px/1.45 Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", sans-serif; }
+  .site { position: sticky; top: 0; z-index: 2; background: rgba(7, 7, 13, 0.96); border-bottom: 1px solid var(--rule); padding: 16px 24px 12px; }
+  h1 { font-size: 1.4rem; margin: 0; font-weight: 800; color: var(--heading); letter-spacing: -0.03em; }
+  .lede, .meta { color: var(--muted); }
+  .lede { margin: 4px 0 10px; }
+  nav { display: flex; flex-wrap: wrap; gap: 14px; }
+  nav a { color: var(--accent); }
+  #q { margin-top: 10px; width: min(420px, 100%); font: inherit; padding: 6px 8px; border: 1px solid var(--rule); background: var(--card); color: var(--ink); }
+  main { padding: 8px 24px 64px; }
+  section { margin-top: 28px; }
+  h2 { font-size: 1.15rem; border-bottom: 1px solid var(--rule); padding-bottom: 6px; color: var(--heading); font-weight: 800; }
+  article { display: grid; grid-template-columns: minmax(220px, 320px) 1fr; gap: 8px 28px; padding: 22px 0; border-bottom: 1px solid var(--rule); }
+  h3 { margin: 0; font-size: 1.05rem; color: var(--heading); }
+  code { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 0.85em; color: var(--muted); }
+  .meta { margin: 4px 0; font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 0.78rem; }
+  .plates { display: flex; flex-wrap: wrap; gap: 14px; align-items: flex-end; }
+  figure { margin: 0; }
+  button { display: block; padding: 0; border: 0; background: transparent; cursor: zoom-in; }
+  img { display: block; max-height: 280px; max-width: min(280px, 70vw); height: auto; background: #07070D; }
+  figcaption { margin-top: 4px; font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 0.75rem; color: var(--muted); }
+  dl { margin: 10px 0 0; }
+  dt { margin-top: 8px; font-size: 0.75rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--accent); }
+  dd { margin: 2px 0 0; }
+  li { margin: 2px 0; }
+  dialog { border: 1px solid var(--rule); padding: 16px 16px 20px; background: #0E0E18; color: var(--ink); max-width: 96vw; max-height: 96vh; }
+  dialog::backdrop { background: rgba(7, 7, 13, 0.84); }
+  dialog img { max-height: calc(96vh - 88px); max-width: 92vw; }
+  dialog p { margin: 8px 0 0; font-family: "JetBrains Mono", ui-monospace, monospace; }
+  dialog form { display: flex; justify-content: flex-end; }
+  dialog form button { cursor: pointer; font: inherit; padding: 4px 8px; color: var(--heading); background: transparent; }
+  @media (max-width: 800px) { article { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<header class="site">
+  <h1>The ABC of Agentic AI · Visual Bible</h1>
+  <p class="lede">0 entities, 0 plates. Click a plate to enlarge it.</p>
+  <nav><a href="#boards">Style boards</a><a href="visual-bible.md">Visual bible</a></nav>
+  <input id="q" type="search" placeholder="Filter by name, mark, or plate" aria-label="Filter">
+</header>
+<main>
+<section id="boards">
+<h2>Style boards</h2>
+<p>Style input only. These subjects are not part of the library.</p>
+<div class="plates"><figure><button type="button" data-caption="dot-matrix" aria-label="dot-matrix"><img src="sources/style-boards/dot-matrix.png" alt="dot-matrix"></button><figcaption>dot-matrix</figcaption></figure><figure><button type="button" data-caption="diagram" aria-label="diagram"><img src="sources/style-boards/diagram.png" alt="diagram"></button><figcaption>diagram</figcaption></figure></div>
+</section>
+</main>
+<dialog id="viewer">
+  <form method="dialog"><button>Close</button></form>
+  <img alt="">
+  <p></p>
+</dialog>
+<script>
+  const viewer = document.querySelector("#viewer");
+  const viewerImg = viewer.querySelector("img");
+  const viewerCap = viewer.querySelector("p");
+  document.querySelector("main").addEventListener("click", (event) => {
+    const button = event.target.closest("button[data-caption]");
+    if (!button) return;
+    const img = button.querySelector("img");
+    viewerImg.src = img.src;
+    viewerImg.alt = img.alt;
+    viewerCap.textContent = button.dataset.caption;
+    viewer.showModal();
+  });
+  const query = document.querySelector("#q");
+  query.addEventListener("input", () => {
+    const needle = query.value.trim().toLowerCase();
+    document.querySelectorAll("article").forEach((article) => {
+      article.hidden = Boolean(needle) && !article.dataset.search.includes(needle);
+    });
+  });
+</script>
+</body>
+</html>

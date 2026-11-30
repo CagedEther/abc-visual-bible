@@ -1,0 +1,419 @@
+{
+  "title": "ABC Visual Bible · Styleguide review",
+  "bible": "abc-visual-bible",
+  "bible_root": "/workspace/abc-visual-bible",
+  "review_html": "review/review.html",
+  "path_note": "Every asset path is relative to the bible root. From review/review.html, prefix each path with ../ so sources/branding/swatches.png becomes ../sources/branding/swatches.png. Keep the page and media in this repo; do not use absolute paths or data URIs unless Daryl asks for a single-file copy.",
+  "storage_key_suggestion": "abc-styleguide-review-v1",
+  "page_notes": [
+    "This is a styleguide and asset review, not an episode stills or clips ledger. Do not use the kit 9:16 review template (How to Build an HTML Review Page, sections 2 and 7: palette and plate proposals are usually hand-written).",
+    "Style the page with ABC Void #07070D, body text #DCDCE8, headings #FFFFFF, and accent #E319CF — not DSE warm paper.",
+    "Render palette entries that have a hex as colour swatches even when path is missing. Render path assets as images (and the GIF as a looping video or img). Label path: “to be made” as a placeholder, not a broken image.",
+    "Alternative candidates share the same id and a candidate letter (a, b, c). Show them side by side so Daryl can pick the formal style board. Candidate a is the provisional board currently named in style.json.",
+    "Useful controls, following the review-page guide: a Needs fix checkbox and note per asset, Copy fix list, and a stable localStorage key (keep abc-styleguide-review-v1 across rebuilds unless the note shape changes).",
+    "Do not treat any draft example (hackathon hero, LinkedIn M1/M2) as approved creative. The M2 card includes a test certification claim that must not be reused."
+  ],
+  "sources": {
+    "branding_guide": "https://app.notion.com/p/40f9d41b8dd78130afa0fd220a71687e",
+    "visual_system": "https://app.notion.com/p/4129d41b8dd781e7bff8ef2b31dcec1a",
+    "logos_usage": "https://app.notion.com/p/4129d41b8dd781c79637e65f2ad9dbba",
+    "voice": "https://app.notion.com/p/4129d41b8dd7810e9a19fa4316868737",
+    "people_characters": "https://app.notion.com/p/4269d41b8dd781afb327ce4af043871d",
+    "editorial_bio_portraits": "https://app.notion.com/p/4129d41b8dd78195afc7cf18e6a7632b",
+    "ad_creative": "https://app.notion.com/p/4129d41b8dd781f4b82af816aa356de4",
+    "what_workflow_diagrams": "https://app.notion.com/p/4279d41b8dd78143ac54f66b1e710a57",
+    "article_explainer_images": "https://app.notion.com/p/4289d41b8dd78168b8bed16e45452a92",
+    "review_page_guide": "https://app.notion.com/p/4289d41b8dd781039d2cef29fc032468"
+  },
+  "assets": [
+    {
+      "id": "swatch-void",
+      "section": "palette",
+      "label": "Void",
+      "hex": "#07070D",
+      "note": "Page background and default ad canvas. Used as paper in style.json.",
+      "source": "https://app.notion.com/p/4129d41b8dd781e7bff8ef2b31dcec1a — Visual System, §9 Color palette. Role: Background."
+    },
+    {
+      "id": "swatch-surface",
+      "section": "palette",
+      "label": "Surface",
+      "hex": "#0D0D1A",
+      "note": "Raised panels, table headers, and WHAT stage chips.",
+      "source": "https://app.notion.com/p/4129d41b8dd781e7bff8ef2b31dcec1a — Visual System, §9 Color palette. Role: Surface."
+    },
+    {
+      "id": "swatch-card",
+      "section": "palette",
+      "label": "Card",
+      "hex": "#0E0E18",
+      "note": "Cards, blockquotes, agent and tool cards.",
+      "source": "https://app.notion.com/p/4129d41b8dd781e7bff8ef2b31dcec1a — Visual System, §9 Color palette. Role: Card."
+    },
+    {
+      "id": "swatch-code",
+      "section": "palette",
+      "label": "Code",
+      "hex": "#111120",
+      "note": "Code blocks.",
+      "source": "https://app.notion.com/p/4129d41b8dd781e7bff8ef2b31dcec1a — Visual System, §9 Color palette. Role: Code."
+    },
+    {
+      "id": "swatch-border",
+      "section": "palette",
+      "label": "Border",
+      "hex": "#1C1C2E",
+      "note": "Card and divider lines. Dim variant is #141420.",
+      "source": "https://app.notion.com/p/4129d41b8dd781e7bff8ef2b31dcec1a — Visual System, §9 Color palette. Role: Border."
+    },
+    {
+      "id": "swatch-border-dim",
+      "section": "palette",
+      "label": "Border dim",
+      "hex": "#141420",
+      "note": "Dim border variant noted in the palette table.",
+      "source": "https://app.notion.com/p/4129d41b8dd781e7bff8ef2b31dcec1a — Visual System, §9 Color palette. Role: Border (dim variant)."
+    },
+    {
+      "id": "swatch-abc-pink",
+      "section": "palette",
+      "label": "ABC Pink",
+      "hex": "#E319CF",
+      "note": "The only accent. Buttons, eyebrows, key words, character brackets. sRGB 227, 25, 207.",
+      "source": "https://app.notion.com/p/4129d41b8dd781e7bff8ef2b31dcec1a — Visual System, §9 Color palette. Role: Primary accent."
+    },
+    {
+      "id": "swatch-pink-dim",
+      "section": "palette",
+      "label": "Pink Dim",
+      "hex": "#6F0A65",
+      "note": "Use sparingly: shadows, shapes, agent pills, dim connectors.",
+      "source": "https://app.notion.com/p/4129d41b8dd781e7bff8ef2b31dcec1a — Visual System, §9 Color palette. Role: Accent dark."
+    },
+    {
+      "id": "swatch-link-pink",
+      "section": "palette",
+      "label": "Link Pink",
+      "hex": "#F06AE4",
+      "note": "Inline links (lighter pink).",
+      "source": "https://app.notion.com/p/4129d41b8dd781e7bff8ef2b31dcec1a — Visual System, §9 Color palette. Role: Link."
+    },
+    {
+      "id": "swatch-white",
+      "section": "palette",
+      "label": "White",
+      "hex": "#FFFFFF",
+      "note": "Headlines, logo text, and primary art. Used as ink in style.json.",
+      "source": "https://app.notion.com/p/4129d41b8dd781e7bff8ef2b31dcec1a — Visual System, §9 Color palette. Role: Heading / on-dark."
+    },
+    {
+      "id": "swatch-text",
+      "section": "palette",
+      "label": "Text",
+      "hex": "#DCDCE8",
+      "note": "Body copy on dark. Never use pure white for body.",
+      "source": "https://app.notion.com/p/4129d41b8dd781e7bff8ef2b31dcec1a — Visual System, §9 Color palette. Role: Body text."
+    },
+    {
+      "id": "swatch-muted",
+      "section": "palette",
+      "label": "Muted",
+      "hex": "#58586E",
+      "note": "Secondary labels and footer only. Do not use for claims or readable feed text.",
+      "source": "https://app.notion.com/p/4129d41b8dd781e7bff8ef2b31dcec1a — Visual System, §9 Color palette. Role: Muted."
+    },
+    {
+      "id": "swatch-human-card",
+      "section": "palette",
+      "label": "Human-lane card",
+      "hex": "#220A24",
+      "note": "WHAT diagrams only: pink-tinted human card with a pink border.",
+      "source": "https://app.notion.com/p/4279d41b8dd78143ac54f66b1e710a57 — WHAT Workflow Diagrams, §4 Node styles."
+    },
+    {
+      "id": "swatch-tool-pill",
+      "section": "palette",
+      "label": "Tool pill outline",
+      "hex": "#9696AC",
+      "note": "WHAT diagrams only: outlined grey tool pill, white text.",
+      "source": "https://app.notion.com/p/4279d41b8dd78143ac54f66b1e710a57 — WHAT Workflow Diagrams, §4 Node styles."
+    },
+    {
+      "id": "swatch-favicon-purple",
+      "section": "palette",
+      "label": "Favicon purple (do not use)",
+      "hex": "#7C6AF7",
+      "note": "Leftover favicon colour on #0D0F14. Not part of the main palette. Do not use in ads or plates.",
+      "source": "https://app.notion.com/p/4129d41b8dd781e7bff8ef2b31dcec1a — Visual System, §9 Color palette, “Do not use.”"
+    },
+    {
+      "id": "palette-sheet",
+      "section": "palette",
+      "label": "Palette swatches sheet",
+      "path": "sources/branding/swatches.png",
+      "note": "Rendered sheet of every colour in the Visual System table, plus the pink glow.",
+      "source": "https://app.notion.com/p/4129d41b8dd781e7bff8ef2b31dcec1a — Visual System, §9, figure “ABC palette, rendered.”"
+    },
+    {
+      "id": "effect-pink-glow",
+      "section": "palette",
+      "label": "Pink glow",
+      "hex": null,
+      "note": "rgba(227,25,207,0.4), the only allowed effect on UI and diagrams. Not used on character or bio plates. Not a solid swatch.",
+      "source": "https://app.notion.com/p/4129d41b8dd781e7bff8ef2b31dcec1a — Visual System, §9 Glow; also §12 Buttons (0 0 24px at 45% pink)."
+    },
+    {
+      "id": "effect-purple-wash",
+      "section": "palette",
+      "label": "Purple radial wash and grid",
+      "hex": null,
+      "note": "About rgba(120,0,200,0.12) at the top of the page, plus a 60px grid of #1C1C2E at about 35% opacity. Approximate; “about” in the source.",
+      "source": "https://app.notion.com/p/4129d41b8dd781e7bff8ef2b31dcec1a — Visual System, §9 Glow / page background."
+    },
+    {
+      "id": "type-specimen",
+      "section": "type",
+      "label": "Type specimen",
+      "path": "sources/branding/type.png",
+      "note": "Rendered in Inter (the ad recommendation). The site itself uses the system sans stack. Mono accents in JetBrains Mono.",
+      "source": "https://app.notion.com/p/4129d41b8dd781e7bff8ef2b31dcec1a — Visual System, §10 Typography, type specimen figure."
+    },
+    {
+      "id": "type-sans",
+      "section": "type",
+      "label": "Ad sans (recommendation)",
+      "path": "to be made",
+      "note": "A live Inter (or Helvetica Neue / Arial) specimen at the site hierarchy sizes is useful; the existing type.png already shows Inter. Site fonts are the system sans stack, not a loaded webfont.",
+      "source": "https://app.notion.com/p/4129d41b8dd781e7bff8ef2b31dcec1a — Visual System, §10. Open item: Inter is a recommendation, not site-confirmed."
+    },
+    {
+      "id": "type-mono",
+      "section": "type",
+      "label": "JetBrains Mono eyebrows",
+      "path": "sources/branding/type.png",
+      "note": "Small uppercase, wide-tracked pink labels and code-style accents. Already visible on the type specimen.",
+      "source": "https://app.notion.com/p/4129d41b8dd781e7bff8ef2b31dcec1a — Visual System, §10; WHAT Workflow Diagrams, §3 Header."
+    },
+    {
+      "id": "type-logo-font",
+      "section": "type",
+      "label": "Logo wordmark font",
+      "path": "to be made",
+      "note": "The wordmark is outlined artwork. No font name is available. Do not retype it. Gap: identify or replace only if Daryl supplies a file.",
+      "source": "https://app.notion.com/p/4129d41b8dd781e7bff8ef2b31dcec1a — Visual System, §10; https://app.notion.com/p/4129d41b8dd781c79637e65f2ad9dbba — Logos & Usage, §14."
+    },
+    {
+      "id": "logo-primary-svg",
+      "section": "logo lockups",
+      "label": "Primary lockup (SVG)",
+      "path": "sources/branding/abs-logo.svg",
+      "note": "Official horizontal lockup, transparent, dark backgrounds only. Pink triangle plus lowercase “agentic business schooled.”",
+      "source": "https://app.notion.com/p/4129d41b8dd781c79637e65f2ad9dbba — Logos & Usage, §14 Official ABC logo (SVG)."
+    },
+    {
+      "id": "logo-primary-png",
+      "section": "logo lockups",
+      "label": "Primary lockup (PNG)",
+      "path": "sources/branding/abs-logo.png",
+      "note": "Raster of the same official lockup, for review and placement.",
+      "source": "https://app.notion.com/p/4129d41b8dd781c79637e65f2ad9dbba — Logos & Usage, §14 Official ABC logo."
+    },
+    {
+      "id": "logo-clear-space",
+      "section": "logo lockups",
+      "label": "Clear space",
+      "path": "sources/branding/logo-clear-space.png",
+      "note": "Empty zone of C (about 25% of logo height, roughly the lowercase “o”) on every side. Inference; the site publishes no formal guidelines.",
+      "source": "https://app.notion.com/p/4129d41b8dd781c79637e65f2ad9dbba — Logos & Usage, §14, clear-space figure."
+    },
+    {
+      "id": "logo-do-dark",
+      "section": "logo lockups",
+      "label": "Do: dark background",
+      "path": "sources/branding/logo-do-dark.png",
+      "note": "Primary lockup on #07070D or another plain, very dark area.",
+      "source": "https://app.notion.com/p/4129d41b8dd781c79637e65f2ad9dbba — Logos & Usage, §14 Do and don't."
+    },
+    {
+      "id": "logo-dont-light-bg",
+      "section": "logo lockups",
+      "label": "Don't: light background",
+      "path": "sources/branding/logo-dont-light-bg.png",
+      "note": "Do not put the lockup on light backgrounds, photos, or busy artwork. The white wordmark disappears.",
+      "source": "https://app.notion.com/p/4129d41b8dd781c79637e65f2ad9dbba — Logos & Usage, §14 Do and don't."
+    },
+    {
+      "id": "logo-dont-stretched",
+      "section": "logo lockups",
+      "label": "Don't: stretch or distort",
+      "path": "sources/branding/logo-dont-stretched.png",
+      "note": "Do not stretch, squash, rotate, skew, or crop the lockup.",
+      "source": "https://app.notion.com/p/4129d41b8dd781c79637e65f2ad9dbba — Logos & Usage, §14 Do and don't."
+    },
+    {
+      "id": "logo-dont-recolored",
+      "section": "logo lockups",
+      "label": "Don't: recolor",
+      "path": "sources/branding/logo-dont-recolored.png",
+      "note": "Do not recolor it (all-white, black, grey, or another hue). It is pink and white only.",
+      "source": "https://app.notion.com/p/4129d41b8dd781c79637e65f2ad9dbba — Logos & Usage, §14 Do and don't."
+    },
+    {
+      "id": "logo-dont-effects",
+      "section": "logo lockups",
+      "label": "Don't: add effects",
+      "path": "sources/branding/logo-dont-effects.png",
+      "note": "Do not add glow, shadow, outline, gradient, or any other effect to the logo.",
+      "source": "https://app.notion.com/p/4129d41b8dd781c79637e65f2ad9dbba — Logos & Usage, §14 Do and don't."
+    },
+    {
+      "id": "logo-favicon-not-brand",
+      "section": "logo lockups",
+      "label": "Favicon (not the brand logo)",
+      "path": "sources/branding/favicon-not-brand-logo.png",
+      "note": "Purple “A” in a circle. Browser-tab icon only. Do not use in ads or as a mark.",
+      "source": "https://app.notion.com/p/4129d41b8dd781c79637e65f2ad9dbba — Logos & Usage, §14 Favicon: not the brand logo."
+    },
+    {
+      "id": "logo-favicon-svg",
+      "section": "logo lockups",
+      "label": "Favicon SVG (not the brand logo)",
+      "path": "sources/branding/favicon.svg",
+      "note": "Source SVG of the favicon, included so it is not mistaken for a lockup.",
+      "source": "https://app.notion.com/p/4129d41b8dd781c79637e65f2ad9dbba — Logos & Usage, §14, favicon.svg."
+    },
+    {
+      "id": "logo-light-background",
+      "section": "logo lockups",
+      "label": "Light-background lockup",
+      "path": "to be made",
+      "note": "Not found on the site or in the package. Ask Daryl. Until supplied, use only the primary lockup on dark backgrounds.",
+      "source": "https://app.notion.com/p/4129d41b8dd781c79637e65f2ad9dbba — Logos & Usage, §14 “Not found on the site.”"
+    },
+    {
+      "id": "logo-standalone-mark",
+      "section": "logo lockups",
+      "label": "Standalone triangle mark",
+      "path": "to be made",
+      "note": "Not found. Do not separate the triangle from the wordmark until Daryl supplies an official standalone mark.",
+      "source": "https://app.notion.com/p/4129d41b8dd781c79637e65f2ad9dbba — Logos & Usage, §14 “Not found” and don'ts."
+    },
+    {
+      "id": "logo-one-color",
+      "section": "logo lockups",
+      "label": "One-color lockup",
+      "path": "to be made",
+      "note": "Not found. Ask Daryl.",
+      "source": "https://app.notion.com/p/4129d41b8dd781c79637e65f2ad9dbba — Logos & Usage, §14 “Not found on the site.”"
+    },
+    {
+      "id": "logo-stacked",
+      "section": "logo lockups",
+      "label": "Stacked lockup",
+      "path": "to be made",
+      "note": "Not found. Ask Daryl.",
+      "source": "https://app.notion.com/p/4129d41b8dd781c79637e65f2ad9dbba — Logos & Usage, §14 “Not found on the site.”"
+    },
+    {
+      "id": "style-board-dot-matrix",
+      "section": "illustration/character samples",
+      "candidate": "a",
+      "label": "Café character (provisional dot-matrix board)",
+      "path": "sources/branding/ABC-Character-Cafe.png",
+      "note": "Official example 01, selected by Daryl on 28 Nov 2026. Currently copied to sources/style-boards/dot-matrix.png as the provisional board. Curly-haired woman, striped turtleneck, mug, flowers.",
+      "source": "https://app.notion.com/p/4269d41b8dd781afb327ce4af043871d — People & Character Illustrations, 01 — Café character."
+    },
+    {
+      "id": "style-board-dot-matrix",
+      "section": "illustration/character samples",
+      "candidate": "b",
+      "label": "Reader character",
+      "path": "sources/branding/ABC-Character-Reader.png",
+      "note": "Official example 02. Bearded man, round glasses, open book, long coat, striped scarf. Alternative candidate for the dot-matrix style board.",
+      "source": "https://app.notion.com/p/4269d41b8dd781afb327ce4af043871d — People & Character Illustrations, 02 — Reader character."
+    },
+    {
+      "id": "style-board-dot-matrix",
+      "section": "illustration/character samples",
+      "candidate": "c",
+      "label": "Farmer character (corrected pink)",
+      "path": "sources/branding/ABC-Character-Farmer.png",
+      "note": "Official example 03, corrected pink version. Use this, not the earlier warmer-pink plants. Alternative candidate for the dot-matrix style board.",
+      "source": "https://app.notion.com/p/4269d41b8dd781afb327ce4af043871d — People & Character Illustrations, 03 — Farmer character."
+    },
+    {
+      "id": "bio-portrait-reference",
+      "section": "illustration/character samples",
+      "label": "Editorial bio portrait reference",
+      "path": "sources/branding/ABS-Dot-Matrix-Portrait-Reference.png",
+      "note": "Head-and-shoulders dot-matrix style and layout reference. For editorial bios only, never for ads.",
+      "source": "https://app.notion.com/p/4129d41b8dd78195afc7cf18e6a7632b — Editorial Bio Portraits, Portrait reference."
+    },
+    {
+      "id": "style-board-diagram",
+      "section": "diagram samples",
+      "candidate": "a",
+      "label": "WHAT accounts-payable diagram (provisional diagram board)",
+      "path": "sources/branding/what-workflow.png",
+      "note": "First frame of the official November 2026 accounts-payable GIF, 1440×900. Currently copied to sources/style-boards/diagram.png as the provisional board.",
+      "source": "https://app.notion.com/p/4279d41b8dd78143ac54f66b1e710a57 — WHAT Workflow Diagrams, §8 Example."
+    },
+    {
+      "id": "what-workflow-gif",
+      "section": "diagram samples",
+      "label": "WHAT accounts-payable animation",
+      "path": "sources/branding/what-workflow.gif",
+      "note": "Official animated example, 20 fps, 14 seconds, 1440×900. Shows token motion, node glow and the loop-back.",
+      "source": "https://app.notion.com/p/4279d41b8dd78143ac54f66b1e710a57 — WHAT Workflow Diagrams, §6 Animation and §8 Example."
+    },
+    {
+      "id": "style-board-diagram",
+      "section": "diagram samples",
+      "candidate": "b",
+      "label": "Hackathon hero workflow (draft)",
+      "path": "sources/branding/example-hackathon-hero.png",
+      "note": "Draft, not approved; shown in the guide for visual style only. Alternative candidate for the diagram style board. Black background, dashed pink agent cards, line icons, mono labels.",
+      "source": "https://app.notion.com/p/4129d41b8dd781e7bff8ef2b31dcec1a — Visual System, §13 Imagery, example-hackathon-hero.png."
+    },
+    {
+      "id": "ui-samples",
+      "section": "ui",
+      "label": "UI samples",
+      "path": "sources/branding/ui.png",
+      "note": "Primary, ghost and nav buttons; eyebrow label; default and hover card; dashed diagram container; callout; list styles.",
+      "source": "https://app.notion.com/p/4129d41b8dd781e7bff8ef2b31dcec1a — Visual System, §12 Buttons and UI, ui.png figure."
+    },
+    {
+      "id": "example-linkedin-m1",
+      "section": "ad examples",
+      "label": "LinkedIn M1-COURSE A (draft style reference)",
+      "path": "sources/branding/example-linkedin-m1-course-a_1200x627.png",
+      "note": "1200×627 draft. Dark canvas, pink italic key words, one pixel metaphor object, logo once in the footer. Not approved copy.",
+      "source": "https://app.notion.com/p/4129d41b8dd781f4b82af816aa356de4 — Ad Creative, Examples & Specs, §15 Example creative."
+    },
+    {
+      "id": "example-linkedin-m2",
+      "section": "ad examples",
+      "label": "LinkedIn M2-CERT B (draft, claims not approved)",
+      "path": "sources/branding/example-linkedin-m2-cert-b_1200x627.png",
+      "note": "1200×627 draft, shown for visual style only. “Earned by building” is a test claim; certification claims need Daryl's sign-off.",
+      "source": "https://app.notion.com/p/4129d41b8dd781f4b82af816aa356de4 — Ad Creative, Examples & Specs, §15 Example creative."
+    },
+    {
+      "id": "neon-sign-hero-approved",
+      "section": "illustration/character samples",
+      "label": "Approved neon-sign hero with metaphor objects",
+      "path": "to be made",
+      "note": "The guide describes the site hero (question mark, milk bottle, abacus, hand writing) but the only packaged hero-like still is the draft hackathon image. An approved neon-sign frame sample would be a useful plate later.",
+      "source": "https://app.notion.com/p/4129d41b8dd781e7bff8ef2b31dcec1a — Visual System, §13 Hero art; https://app.notion.com/p/4289d41b8dd78168b8bed16e45452a92 — Article & Explainer Images, §1 Hero image."
+    },
+    {
+      "id": "metaphor-object-set",
+      "section": "illustration/character samples",
+      "label": "Metaphor object prop plates",
+      "path": "to be made",
+      "note": "Starter prop plates (for example question mark, milk bottle, abacus, hand writing) if Daryl wants them in the library. Do not commission until he settles the brief.",
+      "source": "https://app.notion.com/p/4129d41b8dd781e7bff8ef2b31dcec1a — Visual System, §13 Hero art, original hero concept: metaphor objects."
+    }
+  ]
+}

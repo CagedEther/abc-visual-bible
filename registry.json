@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "generated_by": "python3 scripts/library.py registry",
+  "model": "none — no plates commissioned yet",
+  "style_boards": {
+    "dot-matrix": "sources/style-boards/dot-matrix.png",
+    "diagram": "sources/style-boards/diagram.png"
+  },
+  "entities": {}
+}
