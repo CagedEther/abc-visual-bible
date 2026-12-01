@@ -1,0 +1,9 @@
+{
+ "kind": "character",
+ "id": "evaluator",
+ "name": "the Evaluator",
+ "identity": "a woman in her fifties with a narrow face, gently aged, calm and warm, a small closed-mouth smile. She builds nothing; she reads each page as a stranger would. White and cool gray clothing. An AI sub-agent drawn as a person.",
+ "required_marks": "a narrow-brim hat with a band in ABC Pink; one eye in shadow under the brim; an open jacket with white piping",
+ "forbidden_marks": "sunglasses; a trench coat; the lead's spiral earring; teardrop pendant; dark vest; glasses; spirals; a neck band; a heavy unbroken brow; corner brackets",
+ "episode": "E01"
+}

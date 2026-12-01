@@ -1,6 +1,6 @@
 # The ABC of Agentic AI Visual Bible
 
-Local visual bible for **The ABC of Agentic AI** (formerly Agentic Business School / Agentic Business Schooled), derived from the ABC Branding Guidelines in Notion. It is a brand and marketing bible for ads, article images, diagrams and character illustrations — not a film episode bible.
+Local visual bible for **The ABC of Agentic AI** (formerly Agentic Business School / Agentic Business Schooled), derived from the ABC Branding Guidelines in Notion. It is a brand and marketing bible for ads, article images, diagrams and character illustrations, and (draft) a video bible for narrated 9:16 microdrama episodes: E01 reuses the lead and her four website-crew sub-agents, redrawn in the ABC pixel look. See "Video bible" in visual-bible.md and the drafts in candidates/.
 
 - Read [the visual bible](visual-bible.md) for global rules.
 - Read [the brand summary](brand-summary.md) for the sourced palette, type, logo, imagery and voice rules, with Notion citations.

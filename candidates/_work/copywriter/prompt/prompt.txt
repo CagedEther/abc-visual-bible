@@ -1,0 +1,10 @@
+Square 1:1 reference on Void #07070D. Crisp square-cell pixel / dot-matrix on a regular grid, white and cool gray, with ABC Pink #E319CF used sparingly and only where the subject text names a pink detail. Center the subject with comfortable margins. Library plates for video have no corner brackets, even though the style board shows them. Character and object plates have no embedded text, logos, glow, gradients or paper texture.
+
+SUBJECT: Front portrait, head and shoulders, of the Copywriter. Level or slightly lowered gaze. Empty paper background. This is the canonical face that every later image will copy. Square frame. No text.
+
+Character: the Copywriter.
+Identity: a woman in her late twenties with quick attentive eyes, plain open-line shirt, white and cool gray. Her writing hand is raised near her chin so the fingertips show in the portrait. An AI sub-agent drawn as a person.
+Must show: solid hair pulled into a high ponytail; the fingertips of the writing hand filled in ABC Pink.
+Never show: the lead's spiral earring; teardrop pendant; dark vest; glasses; spirals; a top knot; a curl over the eye; a turned-up collar; a pen; corner brackets; black vest.
+
+[IMAGE 1: sources/style-boards/dot-matrix.png]

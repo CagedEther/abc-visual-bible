@@ -1,0 +1,3 @@
+/workspace/abc-visual-bible/candidates/_work/crew-folders/prompt/refs/01-style-boards-dot-matrix.png
+/workspace/abc-visual-bible/candidates/_work/crew-folders/prompt/refs/02-style-boards-diagram.png
+/workspace/dse-episode-kit/story/episode-05/frames/E05-SC02-SH05.png

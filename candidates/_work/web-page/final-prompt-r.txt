@@ -1,0 +1,16 @@
+Square 1:1 reference on Void #07070D. Crisp square-cell pixel / dot-matrix on a regular grid, white and cool gray, with ABC Pink #E319CF used sparingly and only where the subject text names a pink detail. Center the subject with comfortable margins. Library plates for video have no corner brackets, even though the style board shows them. Character and object plates have no embedded text, logos, glow, gradients or paper texture.
+
+SUBJECT: the client's web page, a single object centered on empty Void, as an insert shot. No hands, no people. Square frame. No text.
+
+Prop: the client's web page.
+Identity: one web page drawn front-on inside a thin browser window outline with a top bar, the parts of a real site in clean pixel blocks. Wording is never legible: lines and bars only.
+Must show: a solid circle at top left beside a row of menu dashes; a picture block of two pixel hills; a heading bar and ruled paragraph lines; three aligned cards; one rounded button filled in ABC Pink.
+Never show: legible words; brand names; a cursor arrow; hands; corner brackets.
+
+[IMAGE 1: sources/style-boards/dot-matrix.png]
+
+[IMAGE 2: sources/style-boards/diagram.png]
+
+[IMAGE 3: DSE original, E05-SC05-SH15.png]
+The image above is the same subject as drawn in the earlier black-ink-on-cream series. Keep its face shape, hair silhouette, pose logic and identity marks so it is recognisably the same subject, but redraw it entirely in this bible's crisp square-cell pixel style: white and cool gray cells on the near-black Void #07070D, with ABC Pink #E319CF only on the named pink detail. Do not copy the cream paper, brush ink, or any clothing colour from it. No corner brackets. No text.
+Redraw note: never write the colour code or any characters anywhere; the button is a plain filled shape.

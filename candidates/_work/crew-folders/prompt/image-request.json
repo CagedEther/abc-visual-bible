@@ -1,0 +1,28 @@
+{
+  "model": "gemini-3.1-flash-image",
+  "endpoint": "models/gemini-3.1-flash-image:generateContent",
+  "generationConfig": {
+    "responseModalities": [
+      "TEXT",
+      "IMAGE"
+    ],
+    "imageConfig": {
+      "aspectRatio": "1:1",
+      "imageSize": "1K"
+    }
+  },
+  "note": "The original sends this same request once per candidate (a, b, c).",
+  "library_root": "/tmp/dse-bible-lib-X0BLoD",
+  "references": [
+    {
+      "n": 1,
+      "file": "refs/01-style-boards-dot-matrix.png",
+      "source": "sources/style-boards/dot-matrix.png"
+    },
+    {
+      "n": 2,
+      "file": "refs/02-style-boards-diagram.png",
+      "source": "sources/style-boards/diagram.png"
+    }
+  ]
+}

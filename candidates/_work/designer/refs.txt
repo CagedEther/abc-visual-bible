@@ -1,0 +1,2 @@
+/workspace/abc-visual-bible/candidates/_work/designer/prompt/refs/01-style-boards-dot-matrix.png
+/workspace/dse-visual-bible/characters/designer/front.png

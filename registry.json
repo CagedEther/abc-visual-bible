@@ -4,7 +4,8 @@
   "model": "none — no plates commissioned yet",
   "style_boards": {
     "dot-matrix": "sources/style-boards/dot-matrix.png",
-    "diagram": "sources/style-boards/diagram.png"
+    "diagram": "sources/style-boards/diagram.png",
+    "pixel-scene": "sources/style-boards/dot-matrix.png"
   },
   "entities": {}
 }

@@ -1,0 +1,9 @@
+{
+ "kind": "character",
+ "id": "lead",
+ "name": "the lead",
+ "identity": "early thirties, South Asian woman with an oval face, lowered almond eyes with distinct upper lashes, quiet posture. She runs a small studio. Wears her everyday look: a collarless open-line shirt under a short vest filled in dark cool gray.",
+ "required_marks": "shoulder-length hair as one solid mass with soft waves and two or three curls at the jaw; one spiral earring; thin chain with a small teardrop pendant in ABC Pink",
+ "forbidden_marks": "glasses; any mark on the cheek; corner brackets; a laptop in the portrait",
+ "episode": "E01"
+}

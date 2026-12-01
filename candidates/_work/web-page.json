@@ -1,0 +1,9 @@
+{
+ "kind": "prop",
+ "id": "web-page",
+ "name": "the client's web page",
+ "identity": "one web page drawn front-on inside a thin browser window outline with a top bar, the parts of a real site in clean pixel blocks. Wording is never legible: lines and bars only.",
+ "required_marks": "a solid circle at top left beside a row of menu dashes; a picture block of two pixel hills; a heading bar and ruled paragraph lines; three aligned cards; one rounded button filled in ABC Pink",
+ "forbidden_marks": "legible words; brand names; a cursor arrow; hands; corner brackets",
+ "episode": "E01"
+}

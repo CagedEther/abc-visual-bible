@@ -1,0 +1,12 @@
+Square 1:1 reference on Void #07070D. Crisp square-cell pixel / dot-matrix on a regular grid, white and cool gray, with ABC Pink #E319CF used sparingly and only where the subject text names a pink detail. Center the subject with comfortable margins. Library plates for video have no corner brackets, even though the style board shows them. Character and object plates have no embedded text, logos, glow, gradients or paper texture.
+
+SUBJECT: the Architect's site map, a single object centered on empty paper, as an insert shot. No hands, no people. Square frame. No text.
+
+Prop: the Architect's site map.
+Identity: a large flat sheet with the site's map: open-line rectangles for pages as rooms, and one continuous path threading through them.
+Must show: six to eight open-line rectangles as rooms; one unbroken path line in ABC Pink threading through the rooms to one small rounded button.
+Never show: legible words; arrows with labels; hands; a pen; corner brackets.
+
+[IMAGE 1: sources/style-boards/dot-matrix.png]
+
+[IMAGE 2: sources/style-boards/diagram.png]

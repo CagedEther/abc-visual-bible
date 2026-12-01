@@ -1,0 +1,9 @@
+{
+ "kind": "location",
+ "id": "apartment",
+ "name": "her apartment",
+ "identity": "her sparse apartment interior where she works at night. Most of the picture is empty Void.",
+ "required_marks": "one tall window on the left wall; a small table with one chair and a closed laptop on it; a bare floor line; one small ABC Pink glow dot on the laptop lid",
+ "forbidden_marks": "wall patterns; shelves full of objects; people in the establishing plate; lamps; corner brackets",
+ "episode": "E01"
+}

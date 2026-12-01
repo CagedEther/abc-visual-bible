@@ -1,7 +1,7 @@
 {
   "version": 1,
   "name": "abc-visual-bible",
-  "description": "Flat, dark, high-contrast retro-terminal look for The ABC of Agentic AI: near-black Void canvas, white pixel or line art, and one ABC Pink accent.",
+  "description": "Flat, dark, high-contrast retro-terminal look for The ABC of Agentic AI: near-black Void canvas, white pixel or line art, and one ABC Pink accent. Also used as a video bible for narrated 9:16 microdrama episodes, with the cast and scenes of the DSE website-crew episode (the lead and her four sub-agents) redrawn in the ABC look.",
   "paper": {
     "rgb": [
       7,
@@ -31,40 +31,42 @@
   },
   "drawing_modes": [
     "dot-matrix",
-    "diagram"
+    "diagram",
+    "pixel-scene"
   ],
   "allowed_modes": [
     "dot-matrix",
-    "diagram"
+    "diagram",
+    "pixel-scene"
   ],
   "mode_boards": {
     "dot-matrix": "sources/style-boards/dot-matrix.png",
-    "diagram": "sources/style-boards/diagram.png"
+    "diagram": "sources/style-boards/diagram.png",
+    "pixel-scene": "sources/style-boards/dot-matrix.png"
   },
   "kind_boards": {
     "character": [
-      "dot-matrix"
+      "pixel-scene"
     ],
     "wardrobe": [
-      "dot-matrix"
+      "pixel-scene"
     ],
     "location": [
-      "dot-matrix",
-      "diagram"
+      "pixel-scene"
     ],
     "prop": [
-      "dot-matrix",
+      "pixel-scene",
       "diagram"
     ]
   },
   "aspect_defaults": {
-    "stills": "1200:627",
+    "stills": "9:16",
     "plates": "1:1",
-    "clips": "1440:900",
-    "clip_width": 1440,
-    "clip_height": 900,
-    "clip_duration_sec": 14,
-    "clip_fps": 20
+    "clips": "9:16",
+    "clip_width": 720,
+    "clip_height": 1280,
+    "clip_duration_sec": 5,
+    "clip_fps": 24
   },
   "forbidden": [
     "photographs of people",
@@ -75,20 +77,38 @@
     "stock robot art",
     "photorealism",
     "paper texture",
-    "Coming November 5"
+    "Coming November 5",
+    "corner brackets in video plates, stills or clips",
+    "letters, words or names inside video frames (names go in post)"
   ],
   "prompt_preamble": "Draw a flat, high-contrast, retro-terminal illustration for The ABC of Agentic AI. Use a near-black Void canvas #07070D. Render subjects as crisp square-cell pixel / dot-matrix art on a regular grid, or as white and pink line diagrams, with white and cool gray forms and dark gaps between cells. Use ABC Pink #E319CF (sRGB 227, 25, 207) sparingly as the only accent — about 5% of the picture, never a large fill except on a single button, badge or diagram pill. Pink glow is the only allowed effect on diagrams and UI; character and bio-portrait plates have no glow, gradients, paper texture, embedded text or logos. No photographs, no real or identifiable people in ad or article scenes, no third-party logos, no stock robot art, and no favicon purple #7C6AF7. Illustrated people follow the official character treatment: full figure with comfortable margins, distinctive hair, clothing, pose and props preserved, and two matching solid ABC Pink right-angle brackets (upper right and lower left; arm length 18% of canvas width, stroke 2.7%, inset 3.4%). Keep every pink detail the same #E319CF as the brackets. Head-and-shoulders contributor portraits follow the editorial bio treatment (about 120 cells across, clothing simplified to dark grayscale, same brackets) and are for editorial bios only, never for ads.",
   "prompts": {
-    "script_opening": "Create images for The ABC of Agentic AI (agenticbusinessschooled.com): article heroes, explainers, WHAT workflow diagrams, character scenes, editorial bio portraits, and ads. Write for non-technical business people. Plain-spoken, builder-first, no hype.",
-    "script_picture_rules": "Pick the image type first. A hero shows one idea as 1 to 3 pixel metaphor objects, optionally inside a neon-sign frame, with generous empty space for a headline. A process diagram follows the WHAT framework: Humans, Agents and Tools lanes, top to bottom, inside a labelled workflow frame. A concept diagram uses dashed pink containers, all-caps mono titles and arrows. A character scene uses the official pixel character treatment. A contributor portrait uses the editorial bio treatment and is not for ads. Keep on-image text short, and only from copy Daryl has approved. Stay on palette: Void #07070D, white headlines, one or two pink key words, body #DCDCE8. Do not use Muted #58586E for anything that must be read.",
+    "script_opening": "Create images and narrated 9:16 microdrama episodes for The ABC of Agentic AI (agenticbusinessschooled.com): video episodes with the recurring cast (the lead and her AI sub-agents, drawn as people), plus article heroes, explainers, WHAT workflow diagrams, character scenes, editorial bio portraits, and ads. Write for non-technical business people. Plain-spoken, builder-first, no hype.",
+    "script_picture_rules": "Pick the image type first. A video still is a vertical 9:16 pixel-scene frame: the recurring cast and locations from the library, crisp square-cell pixel art on Void #07070D, white and cool gray forms, one small ABC Pink #E319CF accent, no corner brackets and no words on screen (names are added in post). A hero shows one idea as 1 to 3 pixel metaphor objects, optionally inside a neon-sign frame, with generous empty space for a headline. A process diagram follows the WHAT framework: Humans, Agents and Tools lanes, top to bottom, inside a labelled workflow frame. A concept diagram uses dashed pink containers, all-caps mono titles and arrows. A standalone character illustration uses the official pixel character treatment with brackets. A contributor portrait uses the editorial bio treatment and is not for ads. Keep on-image text short, and only from copy Daryl has approved. Stay on palette: Void #07070D, white headlines, one or two pink key words, body #DCDCE8. Do not use Muted #58586E for anything that must be read.",
     "script_style_lock": "Near-black Void #07070D canvas, white pixel or line art, ABC Pink #E319CF as the only accent, generous empty dark space. Flat, dark, retro-terminal. No photographs, no third-party logos, no favicon purple, no stock robot art.",
-    "plate_style_lock": "Square 1:1 reference on Void #07070D. Crisp square-cell pixel / dot-matrix on a regular grid, white and cool gray, with ABC Pink #E319CF used sparingly. Center the subject with comfortable margins. Character and object plates have no embedded text, logos, glow, gradients or paper texture.",
+    "plate_style_lock": "Square 1:1 reference on Void #07070D. Crisp square-cell pixel / dot-matrix on a regular grid, white and cool gray, with ABC Pink #E319CF used sparingly and only where the subject text names a pink detail. Center the subject with comfortable margins. Library plates for video have no corner brackets, even though the style board shows them. Character and object plates have no embedded text, logos, glow, gradients or paper texture.",
     "plate_check_message": "Check square framing, Void #07070D background, grid-aligned square cells, complete silhouette, legible required marks, ABC Pink #E319CF with no hue drift, and no photographs, third-party logos, embedded text or favicon purple.",
-    "clips_style_lock": "Maintain the Void canvas RGB ({paper_rgb}), white pixel or line art, and ABC Pink #E319CF as the only accent. Pink glow is the only effect on diagrams and UI. Preserve the grid, marks and palette while motion plays.",
+    "clips_style_lock": "Vertical 9:16 microdrama clip. Maintain the Void canvas RGB ({paper_rgb}), crisp white square-cell pixel art, and ABC Pink #E319CF as the only accent, small and steady. No corner brackets, no on-screen words. Pink glow is the only effect, and only on diagrams and UI. Preserve the grid, faces, marks and palette while motion plays; limited-animation steps are fine.",
     "style_anchor_note": "The image above is a style anchor only: a different {kind}. Match this bible's medium — flat near-black Void, crisp pixel or line art, ABC Pink accent. Do not copy its subject."
   },
   "character_rules": [
     "Illustrated people use the official character treatment: square Void #07070D canvas; crisp square-cell pixel / dot-matrix on a regular grid; white and cool gray forms; ABC Pink #E319CF used sparingly; two matching solid pink right-angle brackets, upper right and lower left, with arm length 18% of canvas width, stroke 2.7%, and inset 3.4%. Keep every pink detail the same #E319CF as the brackets. Full figure visible with comfortable margins. No embedded text, logos, glow, gradients or paper texture.",
-    "Head-and-shoulders contributor portraits follow the editorial bio treatment (about 120 cells across, clothing simplified to dark grayscale, same brackets) and are for editorial bios only, never for ads. Identifiable likenesses are excluded from ads."
-  ]
+    "Head-and-shoulders contributor portraits follow the editorial bio treatment (about 120 cells across, clothing simplified to dark grayscale, same brackets) and are for editorial bios only, never for ads. Identifiable likenesses are excluded from ads.",
+    "Video cast (pixel-scene mode): the recurring cast of the website-crew episode is redrawn in the ABC look. Library plates and video frames have NO corner brackets; brackets stay for standalone marketing illustrations. Each character keeps the silhouette, hair and identity marks of the DSE original so she reads as the same person.",
+    "The lead stays white and cool gray; her only pink is the small teardrop pendant. Each AI sub-agent carries exactly one ABC Pink #E319CF identity detail and is otherwise white and cool gray: Architect, the grid lines on one sleeve; Copywriter, the fingertips of the writing hand; Designer, the filled half of the split collar; Evaluator, the hat band. The single overloaded assistant (man-cowlick) has no pink at all. The DSE agent palette (blue, red, purple, green) is not used in this bible; ABC Pink is the only accent."
+  ],
+  "mode_notes": {
+    "dot-matrix": "Official character and hero treatment for standalone marketing images (brackets allowed).",
+    "diagram": "WHAT workflow and concept diagrams, white and pink line on Void.",
+    "pixel-scene": "Video mode for microdrama characters and scenes: the same crisp square-cell pixel art on Void, white and cool gray forms, one small ABC Pink accent per frame, NO corner brackets, no on-image text. Shares the dot-matrix board until a dedicated scene board is approved."
+  },
+  "marketing_aspects": {
+    "hero": "1200:627",
+    "ad_clip": "1440:900",
+    "ad_clip_width": 1440,
+    "ad_clip_height": 900,
+    "ad_clip_duration_sec": 14,
+    "ad_clip_fps": 20,
+    "note": "The previous marketing defaults, kept for heroes and ads. Video episodes use aspect_defaults (9:16, matching the DSE microdrama pipeline)."
+  }
 }

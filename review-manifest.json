@@ -414,6 +414,263 @@
       "path": "to be made",
       "note": "Starter prop plates (for example question mark, milk bottle, abacus, hand writing) if Daryl wants them in the library. Do not commission until he settles the brief.",
       "source": "https://app.notion.com/p/4129d41b8dd781e7bff8ef2b31dcec1a — Visual System, §13 Hero art, original hero concept: metaphor objects."
+    },
+    {
+      "id": "e01-lead",
+      "section": "E01 characters & scenes",
+      "candidate": "a",
+      "label": "The lead — candidate A",
+      "path": "candidates/lead/candidates/front-a.png",
+      "note": "Draft character plate for the ABC video bible (pixel-scene mode, 1:1, no brackets). Closest to the DSE face; gray vest.",
+      "source": "Redrawn from dse-visual-bible characters/lead/front.png + wardrobe lead-everyday; story from DSE microdrama \"The Crew\" (dse-episode-kit/story/episode-05/episode.md: the lead builds a client website with four sub-agents)."
+    },
+    {
+      "id": "e01-lead",
+      "section": "E01 characters & scenes",
+      "candidate": "b",
+      "label": "The lead — candidate B",
+      "path": "candidates/lead/candidates/front-b.png",
+      "note": "Draft character plate for the ABC video bible (pixel-scene mode, 1:1, no brackets). Black vest, pink earring as well as pendant (extra pink, off-rule).",
+      "source": "Redrawn from dse-visual-bible characters/lead/front.png + wardrobe lead-everyday; story from DSE microdrama \"The Crew\" (dse-episode-kit/story/episode-05/episode.md: the lead builds a client website with four sub-agents)."
+    },
+    {
+      "id": "e01-lead",
+      "section": "E01 characters & scenes",
+      "candidate": "c",
+      "label": "The lead — candidate C",
+      "path": "candidates/lead/candidates/front-c.png",
+      "note": "Draft character plate for the ABC video bible (pixel-scene mode, 1:1, no brackets). Gray vest, softer pixel shading.",
+      "source": "Redrawn from dse-visual-bible characters/lead/front.png + wardrobe lead-everyday; story from DSE microdrama \"The Crew\" (dse-episode-kit/story/episode-05/episode.md: the lead builds a client website with four sub-agents)."
+    },
+    {
+      "id": "e01-architect",
+      "section": "E01 characters & scenes",
+      "candidate": "a",
+      "label": "The Architect — candidate A",
+      "path": "candidates/architect/candidates/front-a.png",
+      "note": "Draft character plate for the ABC video bible (pixel-scene mode, 1:1, no brackets). Pink grid on one rolled sleeve, as specified.",
+      "source": "Redrawn from dse-visual-bible characters/architect/front.png; story from DSE microdrama \"The Crew\" (dse-episode-kit/story/episode-05/episode.md: the lead builds a client website with four sub-agents)."
+    },
+    {
+      "id": "e01-architect",
+      "section": "E01 characters & scenes",
+      "candidate": "b",
+      "label": "The Architect — candidate B",
+      "path": "candidates/architect/candidates/front-b.png",
+      "note": "Draft character plate for the ABC video bible (pixel-scene mode, 1:1, no brackets). Grid on one sleeve but BOTH sleeves pink (off-rule, second sleeve should be white).",
+      "source": "Redrawn from dse-visual-bible characters/architect/front.png; story from DSE microdrama \"The Crew\" (dse-episode-kit/story/episode-05/episode.md: the lead builds a client website with four sub-agents)."
+    },
+    {
+      "id": "e01-copywriter",
+      "section": "E01 characters & scenes",
+      "candidate": "a",
+      "label": "The Copywriter — candidate A",
+      "path": "candidates/copywriter/candidates/front-a.png",
+      "note": "Draft character plate for the ABC video bible (pixel-scene mode, 1:1, no brackets). High ponytail, pink fingertips, crew-neck top.",
+      "source": "Redrawn from dse-visual-bible characters/copywriter/front.png; story from DSE microdrama \"The Crew\" (dse-episode-kit/story/episode-05/episode.md: the lead builds a client website with four sub-agents)."
+    },
+    {
+      "id": "e01-copywriter",
+      "section": "E01 characters & scenes",
+      "candidate": "b",
+      "label": "The Copywriter — candidate B",
+      "path": "candidates/copywriter/candidates/front-b.png",
+      "note": "Draft character plate for the ABC video bible (pixel-scene mode, 1:1, no brackets). Ponytail drawn in outline, collared shirt.",
+      "source": "Redrawn from dse-visual-bible characters/copywriter/front.png; story from DSE microdrama \"The Crew\" (dse-episode-kit/story/episode-05/episode.md: the lead builds a client website with four sub-agents)."
+    },
+    {
+      "id": "e01-copywriter",
+      "section": "E01 characters & scenes",
+      "candidate": "c",
+      "label": "The Copywriter — candidate C",
+      "path": "candidates/copywriter/candidates/front-c.png",
+      "note": "Draft character plate for the ABC video bible (pixel-scene mode, 1:1, no brackets). Dark top, strongest silhouette.",
+      "source": "Redrawn from dse-visual-bible characters/copywriter/front.png; story from DSE microdrama \"The Crew\" (dse-episode-kit/story/episode-05/episode.md: the lead builds a client website with four sub-agents)."
+    },
+    {
+      "id": "e01-designer",
+      "section": "E01 characters & scenes",
+      "candidate": "a",
+      "label": "The Designer — candidate A",
+      "path": "candidates/designer/candidates/front-a.png",
+      "note": "Draft character plate for the ABC video bible (pixel-scene mode, 1:1, no brackets). Split collar half pink, dark shirt.",
+      "source": "Redrawn from dse-visual-bible characters/designer/front.png; story from DSE microdrama \"The Crew\" (dse-episode-kit/story/episode-05/episode.md: the lead builds a client website with four sub-agents)."
+    },
+    {
+      "id": "e01-designer",
+      "section": "E01 characters & scenes",
+      "candidate": "b",
+      "label": "The Designer — candidate B",
+      "path": "candidates/designer/candidates/front-b.png",
+      "note": "Draft character plate for the ABC video bible (pixel-scene mode, 1:1, no brackets). Same as a, cooler gray outline.",
+      "source": "Redrawn from dse-visual-bible characters/designer/front.png; story from DSE microdrama \"The Crew\" (dse-episode-kit/story/episode-05/episode.md: the lead builds a client website with four sub-agents)."
+    },
+    {
+      "id": "e01-designer",
+      "section": "E01 characters & scenes",
+      "candidate": "c",
+      "label": "The Designer — candidate C",
+      "path": "candidates/designer/candidates/front-c.png",
+      "note": "Draft character plate for the ABC video bible (pixel-scene mode, 1:1, no brackets). Light shirt, pink half collar on the other side.",
+      "source": "Redrawn from dse-visual-bible characters/designer/front.png; story from DSE microdrama \"The Crew\" (dse-episode-kit/story/episode-05/episode.md: the lead builds a client website with four sub-agents)."
+    },
+    {
+      "id": "e01-evaluator",
+      "section": "E01 characters & scenes",
+      "candidate": "a",
+      "label": "The Evaluator (E05 hat look) — candidate A",
+      "path": "candidates/evaluator/candidates/front-a.png",
+      "note": "Draft character plate for the ABC video bible (pixel-scene mode, 1:1, no brackets). Pink hat band, eye in shadow, dark open jacket.",
+      "source": "Redrawn from dse-visual-bible characters/evaluator/front-e05-hat.png; story from DSE microdrama \"The Crew\" (dse-episode-kit/story/episode-05/episode.md: the lead builds a client website with four sub-agents)."
+    },
+    {
+      "id": "e01-evaluator",
+      "section": "E01 characters & scenes",
+      "candidate": "b",
+      "label": "The Evaluator (E05 hat look) — candidate B",
+      "path": "candidates/evaluator/candidates/front-b.png",
+      "note": "Draft character plate for the ABC video bible (pixel-scene mode, 1:1, no brackets). Gray jacket with white piping.",
+      "source": "Redrawn from dse-visual-bible characters/evaluator/front-e05-hat.png; story from DSE microdrama \"The Crew\" (dse-episode-kit/story/episode-05/episode.md: the lead builds a client website with four sub-agents)."
+    },
+    {
+      "id": "e01-evaluator",
+      "section": "E01 characters & scenes",
+      "candidate": "c",
+      "label": "The Evaluator (E05 hat look) — candidate C",
+      "path": "candidates/evaluator/candidates/front-c.png",
+      "note": "Draft character plate for the ABC video bible (pixel-scene mode, 1:1, no brackets). Dark jacket, white piping.",
+      "source": "Redrawn from dse-visual-bible characters/evaluator/front-e05-hat.png; story from DSE microdrama \"The Crew\" (dse-episode-kit/story/episode-05/episode.md: the lead builds a client website with four sub-agents)."
+    },
+    {
+      "id": "e01-man-cowlick",
+      "section": "E01 characters & scenes",
+      "candidate": "a",
+      "label": "The single overloaded assistant — candidate A",
+      "path": "candidates/man-cowlick/candidates/front-a.png",
+      "note": "Draft character plate for the ABC video bible (pixel-scene mode, 1:1, no brackets). Gray crew-neck shirt.",
+      "source": "Redrawn from dse-visual-bible characters/man-cowlick/front.png; story from DSE microdrama \"The Crew\" (dse-episode-kit/story/episode-05/episode.md: the lead builds a client website with four sub-agents)."
+    },
+    {
+      "id": "e01-man-cowlick",
+      "section": "E01 characters & scenes",
+      "candidate": "b",
+      "label": "The single overloaded assistant — candidate B",
+      "path": "candidates/man-cowlick/candidates/front-b.png",
+      "note": "Draft character plate for the ABC video bible (pixel-scene mode, 1:1, no brackets). Light crew-neck shirt.",
+      "source": "Redrawn from dse-visual-bible characters/man-cowlick/front.png; story from DSE microdrama \"The Crew\" (dse-episode-kit/story/episode-05/episode.md: the lead builds a client website with four sub-agents)."
+    },
+    {
+      "id": "e01-apartment",
+      "section": "E01 characters & scenes",
+      "candidate": "a",
+      "label": "Her apartment (establishing) — candidate A",
+      "path": "candidates/apartment/candidates/establishing-a.png",
+      "note": "Draft location plate for the ABC video bible (pixel-scene mode, 1:1, no brackets). Pink square dot on the laptop lid; dark corner shadow.",
+      "source": "Redrawn from dse-visual-bible locations/apartment/establishing.png; story from DSE microdrama \"The Crew\" (dse-episode-kit/story/episode-05/episode.md: the lead builds a client website with four sub-agents)."
+    },
+    {
+      "id": "e01-apartment",
+      "section": "E01 characters & scenes",
+      "candidate": "b",
+      "label": "Her apartment (establishing) — candidate B",
+      "path": "candidates/apartment/candidates/establishing-b.png",
+      "note": "Draft location plate for the ABC video bible (pixel-scene mode, 1:1, no brackets). Pink dot on a gray laptop lid.",
+      "source": "Redrawn from dse-visual-bible locations/apartment/establishing.png; story from DSE microdrama \"The Crew\" (dse-episode-kit/story/episode-05/episode.md: the lead builds a client website with four sub-agents)."
+    },
+    {
+      "id": "e01-apartment",
+      "section": "E01 characters & scenes",
+      "candidate": "c",
+      "label": "Her apartment (establishing) — candidate C",
+      "path": "candidates/apartment/candidates/establishing-c.png",
+      "note": "Draft location plate for the ABC video bible (pixel-scene mode, 1:1, no brackets). Pink square on lid, corner drawn with a wall line.",
+      "source": "Redrawn from dse-visual-bible locations/apartment/establishing.png; story from DSE microdrama \"The Crew\" (dse-episode-kit/story/episode-05/episode.md: the lead builds a client website with four sub-agents)."
+    },
+    {
+      "id": "e01-web-page",
+      "section": "E01 characters & scenes",
+      "candidate": "a",
+      "label": "The client web page — candidate A",
+      "path": "candidates/web-page/candidates/insert-a.png",
+      "note": "Draft prop plate for the ABC video bible (pixel-scene mode, 1:1, no brackets). Gray hills on light sky, gray cards.",
+      "source": "Redrawn from E05-SC05-SH15 (clean page, button restored); story from DSE microdrama \"The Crew\" (dse-episode-kit/story/episode-05/episode.md: the lead builds a client website with four sub-agents)."
+    },
+    {
+      "id": "e01-web-page",
+      "section": "E01 characters & scenes",
+      "candidate": "b",
+      "label": "The client web page — candidate B",
+      "path": "candidates/web-page/candidates/insert-b.png",
+      "note": "Draft prop plate for the ABC video bible (pixel-scene mode, 1:1, no brackets). Dot-cell rendering, gray hills.",
+      "source": "Redrawn from E05-SC05-SH15 (clean page, button restored); story from DSE microdrama \"The Crew\" (dse-episode-kit/story/episode-05/episode.md: the lead builds a client website with four sub-agents)."
+    },
+    {
+      "id": "e01-web-page",
+      "section": "E01 characters & scenes",
+      "candidate": "c",
+      "label": "The client web page — candidate C",
+      "path": "candidates/web-page/candidates/insert-c.png",
+      "note": "Draft prop plate for the ABC video bible (pixel-scene mode, 1:1, no brackets). White hills, clean square cells.",
+      "source": "Redrawn from E05-SC05-SH15 (clean page, button restored); story from DSE microdrama \"The Crew\" (dse-episode-kit/story/episode-05/episode.md: the lead builds a client website with four sub-agents)."
+    },
+    {
+      "id": "e01-laptop",
+      "section": "E01 characters & scenes",
+      "candidate": "a",
+      "label": "Her laptop — candidate A",
+      "path": "candidates/laptop/candidates/insert-a.png",
+      "note": "Draft prop plate for the ABC video bible (pixel-scene mode, 1:1, no brackets). Wireframe laptop, faint unreadable lines on screen.",
+      "source": "Redrawn from E05-SC01-SH01 (her laptop); story from DSE microdrama \"The Crew\" (dse-episode-kit/story/episode-05/episode.md: the lead builds a client website with four sub-agents)."
+    },
+    {
+      "id": "e01-laptop",
+      "section": "E01 characters & scenes",
+      "candidate": "b",
+      "label": "Her laptop — candidate B",
+      "path": "candidates/laptop/candidates/insert-b.png",
+      "note": "Draft prop plate for the ABC video bible (pixel-scene mode, 1:1, no brackets). Solid white laptop, faint screen layout.",
+      "source": "Redrawn from E05-SC01-SH01 (her laptop); story from DSE microdrama \"The Crew\" (dse-episode-kit/story/episode-05/episode.md: the lead builds a client website with four sub-agents)."
+    },
+    {
+      "id": "e01-crew-folders",
+      "section": "E01 characters & scenes",
+      "candidate": "a",
+      "label": "The four crew folders — candidate A",
+      "path": "candidates/crew-folders/candidates/insert-a.png",
+      "note": "Draft prop plate for the ABC video bible (pixel-scene mode, 1:1, no brackets). Four folders, two pink tab edges.",
+      "source": "Redrawn from E05-SC02-SH05 (four blank folders fanned); story from DSE microdrama \"The Crew\" (dse-episode-kit/story/episode-05/episode.md: the lead builds a client website with four sub-agents)."
+    },
+    {
+      "id": "e01-crew-folders",
+      "section": "E01 characters & scenes",
+      "candidate": "b",
+      "label": "The four crew folders — candidate B",
+      "path": "candidates/crew-folders/candidates/insert-b.png",
+      "note": "Draft prop plate for the ABC video bible (pixel-scene mode, 1:1, no brackets). Four folders, two pink tab edges, larger.",
+      "source": "Redrawn from E05-SC02-SH05 (four blank folders fanned); story from DSE microdrama \"The Crew\" (dse-episode-kit/story/episode-05/episode.md: the lead builds a client website with four sub-agents)."
+    },
+    {
+      "id": "e01-site-map",
+      "section": "E01 characters & scenes",
+      "candidate": "a",
+      "label": "The Architect's site map — candidate A",
+      "path": "candidates/site-map/candidates/insert-a.png",
+      "note": "Draft prop plate for the ABC video bible (pixel-scene mode, 1:1, no brackets). Path drawn in several segments (not one unbroken line).",
+      "source": "Redrawn from E05-SC04-SH08 (map with one path); story from DSE microdrama \"The Crew\" (dse-episode-kit/story/episode-05/episode.md: the lead builds a client website with four sub-agents)."
+    },
+    {
+      "id": "e01-site-map",
+      "section": "E01 characters & scenes",
+      "candidate": "b",
+      "label": "The Architect's site map — candidate B",
+      "path": "candidates/site-map/candidates/insert-b.png",
+      "note": "Draft prop plate for the ABC video bible (pixel-scene mode, 1:1, no brackets). Six rooms in a grid, one path to the pink button.",
+      "source": "Redrawn from E05-SC04-SH08 (map with one path); story from DSE microdrama \"The Crew\" (dse-episode-kit/story/episode-05/episode.md: the lead builds a client website with four sub-agents)."
     }
-  ]
+  ],
+  "sections_note": "",
+  "extra_sections": [
+    "E01 characters & scenes"
+  ],
+  "e01_note": "The 'E01 characters & scenes' section holds draft candidates for the ABC video bible. Daryl's 'first microdrama episode, where she works with agents to build a website' matches the DSE kit's episode 05 'The Crew' (the DSE bible's own E01 is a different story with ARIA/VERA/LUMEN/SCOUT/ÉLISE/SAGE). Nothing here is in the library yet; Pick one candidate per id."
 }

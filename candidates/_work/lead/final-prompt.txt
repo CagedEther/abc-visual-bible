@@ -1,0 +1,13 @@
+Square 1:1 reference on Void #07070D. Crisp square-cell pixel / dot-matrix on a regular grid, white and cool gray, with ABC Pink #E319CF used sparingly and only where the subject text names a pink detail. Center the subject with comfortable margins. Library plates for video have no corner brackets, even though the style board shows them. Character and object plates have no embedded text, logos, glow, gradients or paper texture.
+
+SUBJECT: Front portrait, head and shoulders, of the lead. Level or slightly lowered gaze. Empty Void background. This is the canonical face that every later image will copy. Square frame. No text.
+
+Character: the lead.
+Identity: early thirties, South Asian woman with an oval face, lowered almond eyes with distinct upper lashes, quiet posture. She runs a small studio. Wears her everyday look: a collarless open-line shirt under a short vest filled in dark cool gray.
+Must show: shoulder-length hair as one solid mass with soft waves and two or three curls at the jaw; one spiral earring; thin chain with a small teardrop pendant in ABC Pink.
+Never show: glasses; any mark on the cheek; corner brackets; a laptop in the portrait.
+
+[IMAGE 1: sources/style-boards/dot-matrix.png]
+
+[IMAGE 2: DSE original, front.png]
+The image above is the same character as drawn in the earlier black-ink-on-cream series. Keep its face shape, hair silhouette, pose logic and identity marks so it is recognisably the same character, but redraw it entirely in this bible's crisp square-cell pixel style: white and cool gray cells on the near-black Void #07070D, with ABC Pink #E319CF only on the named pink detail. Do not copy the cream paper, brush ink, or any clothing colour from it. No corner brackets. No text.

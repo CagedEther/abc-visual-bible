@@ -1,0 +1,9 @@
+{
+ "kind": "prop",
+ "id": "laptop",
+ "name": "her laptop",
+ "identity": "one open laptop seen in three-quarter view, alone on the Void.",
+ "required_marks": "a thin open-line body and keyboard; a dark screen with a faint pixel page layout; one small ABC Pink dot on the screen",
+ "forbidden_marks": "legible words; brand mark; hands; stickers; corner brackets",
+ "episode": "E01"
+}

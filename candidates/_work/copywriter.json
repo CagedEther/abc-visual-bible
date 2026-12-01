@@ -1,0 +1,9 @@
+{
+ "kind": "character",
+ "id": "copywriter",
+ "name": "the Copywriter",
+ "identity": "a woman in her late twenties with quick attentive eyes, plain open-line shirt, white and cool gray. Her writing hand is raised near her chin so the fingertips show in the portrait. An AI sub-agent drawn as a person.",
+ "required_marks": "solid hair pulled into a high ponytail; the fingertips of the writing hand filled in ABC Pink",
+ "forbidden_marks": "the lead's spiral earring; teardrop pendant; dark vest; glasses; spirals; a top knot; a curl over the eye; a turned-up collar; a pen; corner brackets",
+ "episode": "E01"
+}

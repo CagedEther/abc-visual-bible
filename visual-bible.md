@@ -132,3 +132,27 @@ On-image claims, headlines and CTAs belong in the script, not in a plate prompt,
 - The line “Coming November 5” on any ad
 - A second design for a locked character, wardrobe, or prop
 - Copying the style-board subjects as if they were new plates
+
+## Video bible: E01 cast and scenes (draft)
+
+This bible also guides narrated 9:16 microdrama video. Episode E01 reuses the cast and scenes of the DSE website-crew episode ("The Crew", `dse-episode-kit/story/episode-05`): the lead runs a small studio, one overloaded assistant fails her client's website, and she builds a crew of four sub-agents to make it.
+
+- **Mode:** `pixel-scene` — the official square-cell pixel art on Void #07070D, white and cool gray forms, one small ABC Pink accent per frame, **no corner brackets** and no words on screen (names go in post). Brackets stay for standalone marketing illustrations.
+- **Formats:** stills and clips 9:16 (clips 720×1280, 5 s, 24 fps, same as the DSE pipeline); plates 1:1. The old marketing sizes (1200:627 hero, 1440×900 ad clip) are kept under `marketing_aspects` in `style.json`.
+- **Pink rule:** the lead's only pink is her teardrop pendant. Each agent has exactly one pink identity detail. The single assistant has none. The DSE agent colours (blue, red, purple, green) are not used here.
+
+| Id | Who | Marks (pink detail in bold) |
+| --- | --- | --- |
+| lead | the lead | shoulder-length wavy hair mass with two or three curls at the jaw; one spiral earring; thin chain with a **teardrop pendant**; everyday collarless shirt and short vest |
+| architect | the Architect | short hair tucked behind both ears; **fine grid lines across one rolled sleeve** |
+| copywriter | the Copywriter | high ponytail; **fingertips of the writing hand** |
+| designer | the Designer (man) | hair swept straight back; shirt collar split down the middle, **one half filled** |
+| evaluator | the Evaluator (E05 hat look) | narrow-brim hat with a **band**; one eye in shadow under the brim; open jacket with white piping |
+| man-cowlick | the single overloaded assistant | very short hair with one tuft at the front hairline; plain crew-neck; empty neck; no pink |
+| apartment | her apartment | tall window on the left wall; small table, one chair, closed laptop with a **small dot**; bare floor line |
+| web-page | the client's page | browser outline; circle and menu dashes; two-hill picture; heading bar and ruled lines; three cards; **one rounded button** |
+| laptop | her laptop | open laptop, dark screen with a faint page layout, **one small dot** |
+| crew-folders | the four folders | exactly four blank folders fanned, **one tab edge** |
+| site-map | the Architect's map | six to eight open-line rooms; **one unbroken path** to a small button |
+
+Candidates live in `candidates/<id>/` (spec.md draft, zip, bible-report) with a contact sheet at `candidates/contact-sheet.png`. None is promoted. To file a winner: unzip into `_drafts/<id>/`, add the spec, rename the chosen file to the plate name, run `python3 scripts/library.py promote <id>`, then `registry` and `check`.
