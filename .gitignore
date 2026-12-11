@@ -3,3 +3,4 @@ _drafts/
 .env
 __pycache__/
 *.py[cod]
+review/*.zip
